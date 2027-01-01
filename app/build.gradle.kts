@@ -46,6 +46,6 @@ android {
 dependencies {
     implementation("androidx.core:core:1.15.0")
     implementation("androidx.webkit:webkit:1.12.1")
-    // Full native libjxl decoding so .jxl works on every Android device offline
-    implementation("io.github.awxkee:jxl-coder:2.6.1")
+    // Pinned to 2.4.0 for Kotlin 2.0.x & compileSdk 35 compatibility
+    implementation("io.github.awxkee:jxl-coder:2.4.0")
 }
